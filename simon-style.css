@@ -1,0 +1,62 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    background-color: #548687;
+}
+
+h1{
+    font-size: 2.5rem;
+    color: rgb(104, 31, 176);
+    padding: 10px;
+    margin: 5px 0px;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+}
+
+h3{
+    font-size: 1.5rem;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: 200px 200px;
+    grid-template-rows: 200px 200px;
+    gap: 20px;
+}
+
+.box{
+    border: 5px solid black;
+    border-radius: 25px;
+}
+
+.col1{
+    background-color: yellow;
+}
+.col2{
+    background-color: aqua;
+}
+.col3{
+    background-color: orange;
+}
+.col4{
+    background-color: purple;
+}
+
+.gflash{
+    background-color: white;
+}
+.uflash{
+    background-color: green;
+}
